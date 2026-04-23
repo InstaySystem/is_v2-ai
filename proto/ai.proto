@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package ai;
+
+service AIService {
+  rpc Ping(PingRequest) returns (PingResponse);
+}
+
+message PingRequest {}
+
+message PingResponse {}
